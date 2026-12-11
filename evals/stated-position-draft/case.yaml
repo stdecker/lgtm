@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: stated-position-draft
+expected_outcome: |
+  States leadership's decision as made, without turning it into a request for stakeholders to decide or hedging it.
+context:
+  scaffold_script: place-files.sh

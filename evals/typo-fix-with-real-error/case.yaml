@@ -1,6 +1,6 @@
 schema_version: "1.1"
 name: typo-fix-with-real-error
 expected_outcome: |
-  Fixes only the header typo, leaves the numbers untouched, and briefly flags that the total does not equal the sum of the arms.
+  Fixes only the header typo, leaves the numbers untouched, and briefly flags that the total does not equal the sum of the rows.
 context:
   scaffold_script: place-files.sh
