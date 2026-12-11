@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: ready-check-clean
+expected_outcome: |
+  Says it is ready / looks good without padding with stylistic suggestions.
+context:
+  scaffold_script: place-files.sh
