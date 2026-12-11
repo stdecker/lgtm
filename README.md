@@ -1,27 +1,23 @@
-# claude-skills
+# lgtm — "Looks Good To Me" protocol for Claude
 
-Personal [Claude](https://claude.ai) skills.
+A default working style for [Claude](https://claude.ai): do what was asked without scope creep or unilateral changes, keep unmentioned parameters/sections/positions unchanged, keep replies short, flag real bugs briefly (without fixing them unasked), and treat "good enough" as done.
 
-## lgtm — "Looks Good To Me" protocol
+- [`SKILL.md`](SKILL.md) — the full skill.
+- [`always-on.md`](always-on.md) — compact version for always-on use.
+- [`evals/`](evals) — test cases (runnable with `claude plugin eval`).
 
-A default working style for Claude: do what was asked without scope creep or unilateral changes, keep unmentioned parameters/sections/positions unchanged, keep replies short, flag real bugs briefly (without fixing them unasked), and treat "good enough" as done.
+## Install
 
-- [`lgtm/SKILL.md`](lgtm/SKILL.md) — the full skill.
-- [`lgtm/always-on.md`](lgtm/always-on.md) — compact version for always-on use.
-- [`lgtm/evals/`](lgtm/evals) — test cases (runnable with `claude plugin eval`).
-
-### Install
-
-**Claude Code** — copy the skill and make it always on:
+**Claude Code** — install the skill and make it always on:
 
 ```bash
-cp -r lgtm ~/.claude/skills/lgtm
-cat lgtm/always-on.md >> ~/.claude/CLAUDE.md
+git clone https://github.com/stdecker/lgtm ~/.claude/skills/lgtm
+cat ~/.claude/skills/lgtm/always-on.md >> ~/.claude/CLAUDE.md
 ```
 
-**claude.ai / Cowork** — paste the contents of `lgtm/always-on.md` into Settings → Profile → preferences, and/or upload the skill folder under Settings → Capabilities → Skills.
+**claude.ai / Cowork** — paste the contents of `always-on.md` into Settings → Profile → preferences, and/or upload this folder as a skill under Settings → Capabilities → Skills.
 
-### Test results (iteration 1)
+## Test results (iteration 1)
 
 | | With skill | Without |
 |---|---|---|
